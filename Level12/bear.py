@@ -16,12 +16,11 @@ soup = BeautifulSoup(response.text, "html.parser")
 books = []
 
 
-while
     #find all the books on the current page
-    book_cards = soup.select("article.product_pod")
+book_cards = soup.select("article.product_pod")
 
     #go through each card in the list
-    for card in book_cards:
+for card in book_cards:
 
         #find the title
         title_link = card.select_one("h3 a")
